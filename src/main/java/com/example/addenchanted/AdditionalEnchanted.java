@@ -10,23 +10,7 @@ public class AdditionalEnchanted implements ModInitializer {
 
     @Override
     public void onInitialize() {
-        LOGGER.info("===========================================");
-        LOGGER.info("Additional Enchanted Mod Loading...");
-        LOGGER.info("All enchantments can now be combined!");
-        LOGGER.info("- Protection types can be stacked");
-        LOGGER.info("- Sharpness/Smite/Bane of Arthropods can be combined");
-        LOGGER.info("- Fortune and Silk Touch can coexist");
-        LOGGER.info("- And much more!");
-        LOGGER.info("===========================================");
-
-        // Register debug command for testing
-        try {
-            DebugEnchantCommand.register();
-            LOGGER.info("âœ“ Debug command registered: /debugenchant");
-        } catch (Exception e) {
-            LOGGER.warn("Failed to register debug command (this is OK): {}", e.getMessage());
-        }
-
-        LOGGER.info("âœ“ Additional Enchanted Mod Loaded Successfully!");
+        LOGGER.info("Unlimited Combination Enchantment loaded: anvil cost cap removed, " +
+                "enchantment restrictions removed, book-extraction recipe enabled.");
     }
 }
